@@ -14,5 +14,6 @@
  :link: [`Monogatari`](https://github.com/Monogatari/Monogatari) - Monogatari is a simple web visual novel engine, created to bring Visual Novels to the web. </br>
  :link: [`Visual Novel Template`](https://github.com/ker0chan/VisualNovelTemplate) - A simple template for web-based visual novels. Written in javascript, easily customizable.</br>
  :link: [`vn-Canvas`](http://vn-canvas.sourceforge.net/) - A javascript visual novel engine for HTML5 Canvas</b>
+ :link: [`branching-story-kit`](https://github.com/ouba-studio/branching-story-kit) - Zero-dependency browser ESM branching narrative & visual novel choice engine (`MIT`). </br>
 <!-- :wrench: -->
  
